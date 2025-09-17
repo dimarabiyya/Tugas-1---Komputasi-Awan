@@ -1,17 +1,148 @@
 <!DOCTYPE html>
-<link rel="stylesheet" href="style.css">
 <html lang="en">
-    <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Document</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Company Profile</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icon -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('https://picsum.photos/1920/1080?tech') center/cover no-repeat;
+      color: white;
+      padding: 100px 0;
+    }
+    .hero h1 {
+      font-weight: 700;
+    }
+    .services i {
+      font-size: 2.5rem;
+      color: #0d6efd;
+    }
+    footer {
+      background: #0d6efd;
+      color: white;
+      padding: 20px 0;
+    }
+  </style>
 </head>
 <body>
-    <div class="div1">
-        <p>1asdadad</p>
-    </div>
-</body>
 
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">TechCorp</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero text-center" id="home">
+    <div class="container">
+      <h1 class="display-4">Solusi Teknologi Masa Depan</h1>
+      <p class="lead">Kami menghadirkan inovasi digital untuk perkembangan bisnis Anda</p>
+      <a href="#about" class="btn btn-primary btn-lg mt-3">Pelajari Lebih Lanjut</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="py-5" id="about">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="https://picsum.photos/600/400?office" alt="About" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6">
+          <h2>Tentang Kami</h2>
+          <p>Kami adalah perusahaan teknologi yang berfokus pada pengembangan solusi digital seperti website, aplikasi, dan sistem berbasis cloud. Visi kami adalah menjadi mitra terpercaya dalam transformasi digital.</p>
+          <ul>
+            <li>Berpengalaman lebih dari 5 tahun</li>
+            <li>Tim profesional & inovatif</li>
+            <li>Klien dari berbagai sektor industri</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="py-5 bg-light" id="services">
+    <div class="container text-center">
+      <h2 class="mb-4">Layanan Kami</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="p-4 border rounded services shadow-sm h-100">
+            <i class="bi bi-code-slash"></i>
+            <h5 class="mt-3">Web Development</h5>
+            <p>Pembuatan website modern, responsif, dan sesuai kebutuhan bisnis Anda.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 border rounded services shadow-sm h-100">
+            <i class="bi bi-phone"></i>
+            <h5 class="mt-3">App Development</h5>
+            <p>Pengembangan aplikasi mobile untuk Android & iOS dengan performa tinggi.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 border rounded services shadow-sm h-100">
+            <i class="bi bi-cloud-check"></i>
+            <h5 class="mt-3">Cloud Solutions</h5>
+            <p>Implementasi sistem cloud untuk meningkatkan efisiensi perusahaan Anda.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="py-5" id="contact">
+    <div class="container text-center">
+      <h2>Hubungi Kami</h2>
+      <p class="mb-4">Kami siap membantu Anda. Silakan hubungi melalui form berikut.</p>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Nama Lengkap" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Email" required>
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" rows="4" placeholder="Pesan" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 TechCorp. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>
